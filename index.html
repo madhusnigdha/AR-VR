@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR/VR 3D Product Viewer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🛍️ 3D Product Viewer</h1>
+            <p class="subtitle">Rotate • Zoom • Explore in AR</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- 3D Viewer Section -->
+            <div class="viewer-section">
+                <div id="canvas-container" class="canvas-container">
+                    <p class="loading-text">Loading 3D model...</p>
+                </div>
+
+                <!-- Controls Info -->
+                <div class="controls-info">
+                    <div class="control-item">
+                        <span class="icon">🖱️</span>
+                        <span>Drag to Rotate</span>
+                    </div>
+                    <div class="control-item">
+                        <span class="icon">🔍</span>
+                        <span>Scroll to Zoom</span>
+                    </div>
+                    <div class="control-item">
+                        <span class="icon">📱</span>
+                        <span>Mobile: Tap & Drag</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <aside class="sidebar">
+                <div class="product-info">
+                    <h2>Product Details</h2>
+                    <div class="info-item">
+                        <label>Product Name:</label>
+                        <p>Premium 3D Product</p>
+                    </div>
+                    <div class="info-item">
+                        <label>Category:</label>
+                        <p>Electronics / Retail</p>
+                    </div>
+                    <div class="info-item">
+                        <label>Status:</label>
+                        <p>✅ Available</p>
+                    </div>
+                </div>
+
+                <!-- Image Upload Section -->
+                <div class="upload-section">
+                    <h3>Upload Image</h3>
+                    <input type="file" id="image-upload" accept="image/*" class="file-input">
+                    <label for="image-upload" class="upload-label">
+                        📸 Choose Image
+                    </label>
+                    <p class="upload-hint">Supports: JPG, PNG, GIF, WebP</p>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button id="reset-btn" class="btn btn-secondary">
+                        🔄 Reset View
+                    </button>
+                    <button id="ar-btn" class="btn btn-primary">
+                        📱 View in AR
+                    </button>
+                </div>
+
+                <!-- Feature Checklist -->
+                <div class="features-checklist">
+                    <h3>Features</h3>
+                    <div class="feature">
+                        <span class="checkmark">✅</span>
+                        <span>3D Rotation</span>
+                    </div>
+                    <div class="feature">
+                        <span class="checkmark">✅</span>
+                        <span>Zoom Control</span>
+                    </div>
+                    <div class="feature">
+                        <span class="checkmark">✅</span>
+                        <span>AR Button</span>
+                    </div>
+                    <div class="feature">
+                        <span class="checkmark">✅</span>
+                        <span>Responsive Design</span>
+                    </div>
+                    <div class="feature">
+                        <span class="checkmark">✅</span>
+                        <span>Looks Insane</span>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>AR/VR Retail Experience Solution | Smart Ideathon 2026</p>
+        </footer>
+    </div>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- THREE.js Extra Controls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- Main Viewer Script -->
+    <script src="js/viewer.js"></script>
+</body>
+</html>
